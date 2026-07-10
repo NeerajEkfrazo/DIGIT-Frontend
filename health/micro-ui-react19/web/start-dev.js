@@ -30,7 +30,7 @@ async function buildPackages() {
   log('🔨 Building local packages...', colors.yellow);
   
   return new Promise((resolve, reject) => {
-    const buildProcess = spawn('npm', ['run', 'build:packages'], {
+    const buildProcess = spawn('yarn', ['build:packages'], {
       stdio: 'inherit',
       cwd: __dirname
     });
